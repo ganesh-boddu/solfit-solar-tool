@@ -1,0 +1,24 @@
+#map {
+  height: 400px;
+  width: 100%;
+  max-width: 800px;
+  margin-top: 20px;
+}
+button {
+  margin-top: 15px;
+  padding: 10px 14px;
+  cursor: pointer;
+}
+
+#results {
+  margin-top: 15px;
+  max-width: 800px;
+  padding: 12px;
+  border: 1px solid #ccc;
+}
+
+#searchBtn {
+  padding: 7px 10px;
+  margin-left: 6px;
+  cursor: pointer;
+}

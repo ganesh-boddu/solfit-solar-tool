@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Solfit Solar Assessment Tool</title>
+
+  <link rel="stylesheet" href="https://unpkg.com/leaflet/dist/leaflet.css" />
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <h1>Solfit Solar Assessment Tool</h1>
+  <p>Check if solar PV is suitable for your property</p>
+
+<label>Click on the map to select location:</label>
+
+<div style="margin-bottom: 10px; position: relative;">
+  <label for="searchBox"><b>Search location:</b></label><br>
+  <input id="searchBox" type="text" placeholder="e.g. NE1 1EE or Newcastle" style="width: 320px; padding: 6px;">
+  <button id="searchBtn">Search</button>
+
+  <!-- Autocomplete dropdown -->
+  <div id="suggestions" style="
+    width: 320px;
+    border: 1px solid #ccc;
+    display: none;
+    position: absolute;
+    background: white;
+    z-index: 9999;
+  "></div>
+</div>
+  <div id="map"></div>
+<label>Available roof area (m²):</label>
+<input id="roofArea" type="number" placeholder="e.g. 25">
+
+<label>Roof direction:</label>
+<select id="direction">
+  <option>South</option>
+  <option>East</option>
+  <option>West</option>
+  <option>North</option>
+</select>
+<button id="getSolarBtn">Get Solar Estimate (PVGIS)</button>
+
+<div id="results"></div>
+
+  <script src="https://unpkg.com/leaflet/dist/leaflet.js"></script>
+  <script src="script.js"></script>
+
+</body>
+</html>
